@@ -7,42 +7,37 @@
   <meta name="description" content="Portfolio of Ishaan Sahu — Software Engineer, ML Engineer, Full-Stack Developer.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <noscript>
     <style>
-      .intro-overlay { display:none !important; }
-      .reveal { opacity:1 !important; transform:none !important; }
-      .timeline-item { opacity:1 !important; transform:none !important; }
+      .intro-overlay { display: none !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+      .timeline-item { opacity: 1 !important; transform: none !important; }
     </style>
   </noscript>
 </head>
 <body>
 
-  <!-- Ambient blobs -->
-  <div class="blob blob-1" aria-hidden="true"></div>
-  <div class="blob blob-2" aria-hidden="true"></div>
-  <div class="blob blob-3" aria-hidden="true"></div>
-
-  <!-- ===== INTRO ===== -->
-  <div id="intro-overlay" class="intro-overlay" role="dialog" aria-label="Loading animation">
+  <!-- ===== INTRO: Duck vs Viruses ===== -->
+  <div id="intro-overlay" class="intro-overlay">
     <div class="intro-inner">
-      <p class="intro-label">// initializing portfolio</p>
-      <canvas id="duck-canvas" width="820" height="290"></canvas>
-      <div class="intro-status" id="intro-status" aria-live="polite"></div>
+      <p class="intro-label">// SYSTEM SECURITY SCAN</p>
+      <canvas id="duck-canvas" width="800" height="280"></canvas>
+      <div class="intro-status" id="intro-status"></div>
     </div>
-    <div class="intro-skip" aria-label="Click to skip">click anywhere to skip</div>
+    <div class="intro-skip">click anywhere to skip</div>
   </div>
 
   <!-- ===== NAVBAR ===== -->
-  <nav id="navbar" role="navigation" aria-label="Main navigation">
+  <nav id="navbar">
     <div class="nav-container">
-      <a href="#hero" class="logo" aria-label="Home">IS<span style="color:var(--violet)">.</span></a>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+      <a href="#hero" class="logo">IS<span class="logo-dot">.</span></a>
+      <div class="hamburger" id="hamburger">
         <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="nav-links" role="list">
-        <li><a href="#hero"       class="active">Home</a></li>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
@@ -53,192 +48,125 @@
   </nav>
 
   <!-- ===== HERO ===== -->
-  <section id="hero" class="hero page-section" aria-label="Introduction">
-    <div class="hero-bg" aria-hidden="true">
+  <section id="hero" class="hero page-section">
+    <div class="hero-bg">
       <canvas id="neural-canvas"></canvas>
     </div>
     <div class="hero-content container reveal">
-
-      <!-- "Now Playing" music strip -->
-      <div class="now-playing" aria-label="Now playing indicator">
-        <div class="np-bars" aria-hidden="true">
-          <span></span><span></span><span></span><span></span>
-        </div>
-        <span id="hero-status-text">Open to Opportunities</span>
+      <div class="status-badge" id="hero-status">
+        <span class="pulse-dot"></span>
+        <span id="hero-status-text">Loading...</span>
       </div>
-
-      <h1 class="hero-heading" id="hero-heading">
-        <span class="greet-line">Hello, I'm</span>
-        <span class="name-line" id="hero-name">Ishaan Sahu</span>
-      </h1>
-
-      <div class="typewriter-wrap" aria-live="polite">
-        <span id="typewriter"></span><span class="caret" aria-hidden="true"></span>
+      <h1 class="hero-heading" id="hero-heading">Hi, I'm <span class="accent-text">Ishaan Sahu</span>.</h1>
+      <div class="typewriter-container">
+        <span id="typewriter" class="typewriter"></span><span class="caret">|</span>
       </div>
-
       <p class="hero-subtext" id="hero-subtext"></p>
-
       <div class="hero-ctas">
-        <a href="#projects" class="btn btn-primary">View My Work</a>
-        <a href="#contact"  class="btn btn-outline">Let's Talk</a>
-        <a href="assets/resume.pdf" target="_blank" rel="noopener" class="btn btn-outline" id="hero-resume-btn">Resume ↗</a>
+        <a href="#projects" class="btn btn-primary">View My Projects</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        <a href="assets/resume.pdf" target="_blank" class="btn btn-outline" id="hero-resume-btn">Download Resume</a>
       </div>
-
-      <!-- Social row + waveform -->
       <div class="social-row" id="hero-socials"></div>
-
     </div>
   </section>
 
   <!-- ===== ABOUT ===== -->
-  <section id="about" class="about page-section" aria-label="About me">
+  <section id="about" class="about page-section">
     <div class="container reveal">
       <div class="about-grid">
-
         <div class="about-visual">
-          <div class="avatar-wrap">
-            <div class="avatar-ring-outer" aria-hidden="true">
-              <div class="avatar-ring-mask"></div>
-            </div>
-            <img src="assets/photo.jpg" alt="Ishaan Sahu" class="avatar-photo" id="avatar-photo"
-                 onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';">
-            <div class="avatar-placeholder" id="avatar-fallback" style="display:none;" aria-hidden="true">IS</div>
-            <!-- Floating music notes -->
-            <span class="avatar-note" aria-hidden="true">♪</span>
-            <span class="avatar-note" aria-hidden="true">♫</span>
+          <div class="avatar-container">
+            <div class="avatar-ring inner-ring"></div>
+            <div class="avatar-ring outer-ring"></div>
+            <img src="assets/photo.jpg" alt="Ishaan Sahu" class="avatar-photo" id="avatar-photo" onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';">
+            <div class="avatar-placeholder" id="avatar-fallback" style="display:none;">IS</div>
           </div>
         </div>
-
         <div class="about-text">
-          <span class="section-eyebrow">About Me</span>
-          <h2 class="section-title">Building things that <span class="italic">matter.</span></h2>
-          <blockquote class="about-quote">"Taking complex technical problems and refining them into elegant, minimalist solutions."</blockquote>
-          <p class="about-bio" id="about-bio"></p>
+          <h2 class="section-title">About Me</h2>
+          <blockquote class="italic-quote">"Taking complex technical problems and refining them into elegant, minimalist solutions."</blockquote>
+          <p id="about-bio"></p>
           <div class="stats-row">
-            <div class="stat-item">
-              <span class="stat-num" data-target="2">0</span><span class="stat-num">+</span>
-              <span class="stat-lbl">Years Coding</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-num" data-target="5">0</span><span class="stat-num">+</span>
-              <span class="stat-lbl">Projects Built</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-num" data-target="3">0</span><span class="stat-num">+</span>
-              <span class="stat-lbl">Internships</span>
-            </div>
+            <div class="stat-item"><span class="stat-number" data-target="2">0</span><span>+</span><div class="stat-label">Years Coding</div></div>
+            <div class="stat-item"><span class="stat-number" data-target="5">0</span><span>+</span><div class="stat-label">Projects Built</div></div>
+            <div class="stat-item"><span class="stat-number" data-target="3">0</span><span>+</span><div class="stat-label">Internships</div></div>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
   <!-- ===== RESUME ===== -->
-  <section id="resume" class="resume-section page-section" aria-label="Resume download">
+  <section id="resume" class="resume-section page-section">
     <div class="container reveal">
       <div class="resume-card">
-        <div style="display:flex; align-items:center; gap:1.25rem;">
-          <div class="record-deco" aria-hidden="true"></div>
-          <div class="resume-info">
-            <h3>My Resume</h3>
-            <p>Latest version — updated with all projects and internships.</p>
-          </div>
+        <div class="resume-info">
+          <h3>📄 My Resume</h3>
+          <p>Download my latest resume to learn more about my experience and qualifications.</p>
         </div>
-        <a href="assets/resume.pdf" target="_blank" rel="noopener" class="resume-download-btn" id="resume-download-link">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
-          Download PDF
+        <a href="assets/resume.pdf" target="_blank" class="resume-download-btn" id="resume-download-link">
+          <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+          Download Resume
         </a>
       </div>
     </div>
   </section>
 
   <!-- ===== SKILLS ===== -->
-  <section id="skills" class="skills page-section" aria-label="Skills">
+  <section id="skills" class="skills page-section">
     <div class="container reveal">
-      <span class="section-eyebrow">Arsenal</span>
-      <h2 class="section-title">Skills &amp; <span class="italic">Technologies</span></h2>
+      <h2 class="section-title">Skills &amp; Arsenal</h2>
       <div id="skills-container" class="skills-grid"></div>
     </div>
   </section>
 
   <!-- ===== PROJECTS ===== -->
-  <section id="projects" class="projects page-section" aria-label="Projects">
+  <section id="projects" class="projects page-section">
     <div class="container reveal">
-      <span class="section-eyebrow">Work</span>
-      <h2 class="section-title">Featured <span class="italic">Projects</span></h2>
+      <h2 class="section-title">Featured Work</h2>
       <div id="featured-projects" class="featured-grid"></div>
-
-      <div class="mt-lg">
-        <span class="section-eyebrow">More</span>
-        <h2 class="section-title" style="margin-bottom:1.5rem;">All <span class="italic">Repositories</span></h2>
-        <div id="all-projects" class="all-projects-grid"></div>
-      </div>
+      <h2 class="section-title mt-lg">All Projects</h2>
+      <div id="all-projects" class="all-projects-grid"></div>
     </div>
   </section>
 
   <!-- ===== EXPERIENCE ===== -->
-  <section id="experience" class="experience page-section" aria-label="Experience">
+  <section id="experience" class="experience page-section">
     <div class="container reveal">
-      <span class="section-eyebrow">Journey</span>
-      <h2 class="section-title">Experience &amp; <span class="italic">Timeline</span></h2>
+      <h2 class="section-title">Experience &amp; Journey</h2>
       <div class="timeline" id="timeline-container">
-        <div class="timeline-line">
-          <div class="timeline-line-fill" id="timeline-fill"></div>
-        </div>
+        <div class="timeline-line"></div>
       </div>
     </div>
   </section>
 
   <!-- ===== CONTACT ===== -->
-  <section id="contact" class="contact page-section" aria-label="Contact">
-    <div class="container">
-      <div class="contact-header reveal">
-        <span class="section-eyebrow" style="justify-content:center; margin-bottom:1rem;">
-          <span style="width:24px; height:1px; background:var(--violet);"></span>
-          Contact
-        </span>
-        <h2 class="section-title">Let's Build Something <span class="italic">Together.</span></h2>
-        <p class="contact-subtext">Open to opportunities in AI, Web Development, and Cybersecurity.</p>
-      </div>
-
-      <!-- Spinning vinyl -->
-      <div class="contact-vinyl reveal" aria-hidden="true">
-        <div class="vinyl"></div>
-      </div>
-
-      <div class="contact-grid reveal" id="contact-links-grid"></div>
-
-      <div class="contact-divider reveal">
-        <span>or send a message</span>
-      </div>
-
-      <div class="contact-form-wrap reveal">
+  <section id="contact" class="contact page-section">
+    <div class="container reveal">
+      <h2 class="section-title center">Let's Build Something Together.</h2>
+      <p class="contact-subtext center">Open to opportunities in AI, Web Development, and Cybersecurity.</p>
+      <div class="contact-links-grid" id="contact-links-grid"></div>
+      <div class="contact-divider"><span>or send a message</span></div>
+      <div class="contact-form-container">
         <form id="contact-form" class="contact-form" name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
           <input type="hidden" name="form-name" value="contact">
           <p class="hidden" style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
-          <div class="form-group"><input type="text" name="name" required placeholder="Your Name" autocomplete="name"></div>
-          <div class="form-group"><input type="email" name="email" required placeholder="Your Email" autocomplete="email"></div>
+          <div class="form-group"><input type="text" name="name" required placeholder="Your Name"></div>
+          <div class="form-group"><input type="email" name="email" required placeholder="Your Email"></div>
           <div class="form-group"><textarea name="message" required placeholder="Your Message" rows="5"></textarea></div>
           <button type="submit" class="btn btn-primary btn-submit" id="contact-submit-btn">Send Message</button>
         </form>
-        <div id="form-message" class="form-message" role="alert"></div>
+        <div id="form-message" class="form-message"></div>
       </div>
     </div>
   </section>
 
   <!-- ===== FOOTER ===== -->
-  <footer id="footer" role="contentinfo">
-    <div class="container">
-      <div class="footer-inner">
-        <span class="footer-copy" id="footer-text"></span>
-        <div class="footer-socials" id="footer-socials-row"></div>
-      </div>
-      <div class="footer-note">
-        <span class="mini-wave" aria-hidden="true"><span></span><span></span><span></span></span>
-        crafted with code &amp; good music
-        <span class="mini-wave" aria-hidden="true"><span></span><span></span><span></span></span>
-      </div>
+  <footer id="footer">
+    <div class="container footer-container">
+      <p id="footer-text"></p>
+      <div class="footer-socials" id="footer-socials-row"></div>
     </div>
   </footer>
 
