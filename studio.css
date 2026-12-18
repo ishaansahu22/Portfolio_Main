@@ -46,5 +46,15 @@ body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(ellipse a
 .pet-choices{display:flex;flex-wrap:wrap;gap:6px}
 .pet-choices button{background:#30253e;color:#e6dbff;border:1px solid #665278;border-radius:5px;padding:5px 8px;font:inherit;cursor:pointer}
 .pet-choices button:hover{background:#48365e}
+.studio-visual{display:flex;flex-direction:column;gap:14px;min-height:0;aspect-ratio:auto;padding:54px 18px 18px;align-items:stretch}
+.pet-arena{width:100%;height:clamp(165px,19vw,230px);flex:none;border:1px solid #40364f;border-radius:10px;background:radial-gradient(ellipse at bottom,#30233e,#15121c 75%)}
+.skyline{justify-content:flex-end;padding-bottom:12px;opacity:.8}
+.skyline pre{font:clamp(11px,1.65vw,18px)/1.05 var(--font-mono);margin:0}
+.sky-caption{font-size:9px;letter-spacing:.12em}
+.ascii-pet{background:none;padding:0;font-size:38px}
+.ascii-pet:empty::before{content:'\25D5'}
+.pet-chat{width:100%;padding:12px;border-radius:10px}
+.pet-chat p{min-height:0;margin:0 0 10px}
+.pet-choices button{font-size:12px;padding:6px 9px}
 @media(max-width:850px){.hero{flex-direction:column;justify-content:center;padding:110px 20px 45px;gap:28px}.hero-content{width:100%;margin:0;padding:0}.studio-visual{width:min(85vw,360px);margin:0}.studio-wave{bottom:40px}.studio-top,.studio-bottom{font-size:9px;padding:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
