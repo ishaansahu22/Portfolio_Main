@@ -39,5 +39,12 @@ body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(ellipse a
 .sky-caption{color:#9987b0;margin-top:6px}
 .ascii-pet{z-index:2;background:#21192cbb;border-radius:50%;padding:0 3px}
 .pet-target{z-index:3}
+.studio-visual{grid-template-rows:42px minmax(0,1fr) auto 34px;align-items:center;aspect-ratio:auto;min-height:410px;padding:42px 0 34px}
+.pet-arena{width:90%;height:190px}
+.pet-chat{width:90%;padding:10px 12px;border:1px solid #51445f;border-radius:8px;background:#211a2d;font:13px/1.45 var(--font-mono);color:#e6dbff}
+.pet-chat p{margin:0 0 8px;min-height:2.8em}
+.pet-choices{display:flex;flex-wrap:wrap;gap:6px}
+.pet-choices button{background:#30253e;color:#e6dbff;border:1px solid #665278;border-radius:5px;padding:5px 8px;font:inherit;cursor:pointer}
+.pet-choices button:hover{background:#48365e}
 @media(max-width:850px){.hero{flex-direction:column;justify-content:center;padding:110px 20px 45px;gap:28px}.hero-content{width:100%;margin:0;padding:0}.studio-visual{width:min(85vw,360px);margin:0}.studio-wave{bottom:40px}.studio-top,.studio-bottom{font-size:9px;padding:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
