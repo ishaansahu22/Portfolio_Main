@@ -27,5 +27,10 @@ body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(ellipse a
 .studio-visual{background:repeating-linear-gradient(0deg,#ffffff08 0 1px,transparent 1px 4px),#17151e}
 .ascii-art{font:clamp(12px,2vw,24px)/1.05 var(--font-mono);color:#b69aff;white-space:pre;filter:drop-shadow(0 0 12px #b69aff55);animation:asciiGlow 5s ease-in-out infinite alternate}
 @keyframes asciiGlow{to{opacity:.72}}
+.pet-arena{position:relative;width:78%;height:56%;overflow:hidden;display:grid;place-items:center;cursor:crosshair;touch-action:pan-y}
+.pet-arena .ascii-art{font:clamp(12px,1.8vw,21px)/1.45 var(--font-mono);color:#796893;animation:none;user-select:none;pointer-events:none}
+.ascii-pet,.pet-target{position:absolute;left:50%;top:50%;pointer-events:none;transform:translate(-50%,-50%)}
+.ascii-pet{color:#dec7ff;font:700 48px/1 var(--font-mono);text-shadow:0 0 18px #b69aff99}
+.pet-target{color:#81d5b0;font:18px var(--font-mono);opacity:0}
 @media(max-width:850px){.hero{flex-direction:column;justify-content:center;padding:110px 20px 45px;gap:28px}.hero-content{width:100%;margin:0;padding:0}.studio-visual{width:min(85vw,360px);margin:0}.studio-wave{bottom:40px}.studio-top,.studio-bottom{font-size:9px;padding:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
