@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="studio.css">
   <noscript>
     <style>
       .intro-overlay { display: none !important; }
@@ -18,16 +19,6 @@
   </noscript>
 </head>
 <body>
-
-  <!-- ===== INTRO: Duck vs Viruses ===== -->
-  <div id="intro-overlay" class="intro-overlay">
-    <div class="intro-inner">
-      <p class="intro-label">// SYSTEM SECURITY SCAN</p>
-      <canvas id="duck-canvas" width="800" height="280"></canvas>
-      <div class="intro-status" id="intro-status"></div>
-    </div>
-    <div class="intro-skip">click anywhere to skip</div>
-  </div>
 
   <!-- ===== NAVBAR ===== -->
   <nav id="navbar">
@@ -49,9 +40,6 @@
 
   <!-- ===== HERO ===== -->
   <section id="hero" class="hero page-section">
-    <div class="hero-bg">
-      <canvas id="neural-canvas"></canvas>
-    </div>
     <div class="hero-content container reveal">
       <div class="status-badge" id="hero-status">
         <span class="pulse-dot"></span>
@@ -68,6 +56,20 @@
         <a href="assets/resume.pdf" target="_blank" class="btn btn-outline" id="hero-resume-btn">Download Resume</a>
       </div>
       <div class="social-row" id="hero-socials"></div>
+    </div>
+    <div class="studio-visual" aria-hidden="true">
+      <div class="studio-top"><span>IS / FIELD NOTES</span><span>FIG. 01</span></div>
+      <pre class="ascii-art">          .       .
+      .  : : .  : :  .
+    : : : ::: :: ::: : :
+  . : ::: :::: :::: ::: : .
+  : ::: ::::: ::::: ::::
+   : ::: ::::::::: ::: :
+    . :::: ::::: :::: .
+      . :::: ::: ::: .
+         . :: :: .
+            ..</pre>
+      <div class="studio-bottom"><span>FORM / SIGNAL</span><span>ISH · 2027</span></div>
     </div>
   </section>
 
@@ -125,6 +127,7 @@
   <section id="projects" class="projects page-section">
     <div class="container reveal">
       <h2 class="section-title">Featured Work</h2>
+      <img class="project-signal-strip" src="assets/project-signals.svg" alt="Abstract illustrations for CloudRestore, RiskBound, XAI NIDS and Eventra">
       <div id="featured-projects" class="featured-grid"></div>
       <h2 class="section-title mt-lg">All Projects</h2>
       <div id="all-projects" class="all-projects-grid"></div>

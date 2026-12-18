@@ -30,16 +30,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // Start fetching content in parallel with intro anim
     const contentPromise = fetchContent();
 
-    // Run duck intro (or skip immediately on click)
-    await runDuckIntro();
-
-    // Fade out intro overlay
+    // Show the portfolio immediately.
     const overlay = document.getElementById('intro-overlay');
-    if (overlay) {
-      overlay.classList.add('fade-out');
-      await sleep(650);
-      overlay.remove();
-    }
+    if (overlay) overlay.remove();
 
     clearTimeout(safetyTimer);
 
@@ -51,7 +44,6 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.classList.add('js-ready');
     initPageNavigation();
     initMobileNav();
-    initHeroCanvas();
     initContactForm();
 
     // Show starting page
@@ -315,7 +307,8 @@ document.addEventListener('DOMContentLoaded', () => {
     try { populateProjects(data.pinnedProjects, data.hiddenRepos); } catch(e){ console.warn(e); }
     try { populateExperience(data.experience); } catch(e){ console.warn(e); }
     try { populateContact(data.identity, data.siteSettings); } catch(e){ console.warn(e); }
-    try { initTypewriter(data.identity.roles); } catch(e){ console.warn(e); }
+    const role = document.getElementById('typewriter');
+    if (role) role.textContent = 'Software · Machine Learning · Product';
   }
 
   /* ===== SVG ICONS ===== */
