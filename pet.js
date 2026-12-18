@@ -15,7 +15,7 @@
       y += dy * step;
     }
     const mouth = Math.floor(time / 160) % 2;
-    pet.textContent = mouth ? 'ᗧ' : '●';
+    pet.textContent = mouth ? '\u15e7' : '\u25cf';
     pet.style.left = (x * 100) + '%';
     pet.style.top = (y * 100) + '%';
     pet.style.transform = 'translate(-50%,-50%) scaleX(' + (dx < 0 ? -1 : 1) + ')';

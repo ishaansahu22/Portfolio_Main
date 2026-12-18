@@ -32,5 +32,12 @@ body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(ellipse a
 .ascii-pet,.pet-target{position:absolute;left:50%;top:50%;pointer-events:none;transform:translate(-50%,-50%)}
 .ascii-pet{color:#dec7ff;font:700 48px/1 var(--font-mono);text-shadow:0 0 18px #b69aff99}
 .pet-target{color:#81d5b0;font:18px var(--font-mono);opacity:0}
+.skyline{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;color:#77668d;opacity:.85}
+.skyline pre{font:clamp(9px,1.45vw,19px)/1.15 var(--font-mono);white-space:pre;text-shadow:0 0 10px #b69aff44}
+.sky-sign,.sky-caption{font:clamp(8px,1vw,12px) var(--font-mono);letter-spacing:.06em}
+.sky-sign{color:#cdb5ff;transform:rotate(-4deg);border:1px solid #796393;padding:4px 8px;margin-bottom:6px;background:#211a2d}
+.sky-caption{color:#9987b0;margin-top:6px}
+.ascii-pet{z-index:2;background:#21192cbb;border-radius:50%;padding:0 3px}
+.pet-target{z-index:3}
 @media(max-width:850px){.hero{flex-direction:column;justify-content:center;padding:110px 20px 45px;gap:28px}.hero-content{width:100%;margin:0;padding:0}.studio-visual{width:min(85vw,360px);margin:0}.studio-wave{bottom:40px}.studio-top,.studio-bottom{font-size:9px;padding:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
